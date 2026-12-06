@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#facc15" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Resonator: drei schwingende Saiten unterschiedlicher Länge -->
+    <path d="M64 60 C78 100 78 156 64 196"/>
+    <path d="M128 76 C140 108 140 148 128 180"/>
+    <path d="M192 92 C202 116 202 140 192 164"/>
+  </g>
+</svg>
